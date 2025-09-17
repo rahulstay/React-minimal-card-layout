@@ -1,0 +1,24 @@
+.con{
+    max-width: 350px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+.imgcon{
+
+    padding: 100px;
+    background-color: rgba(197, 197, 197, 0.726);
+    text-align: center;
+
+}
+.infocon h5{
+    margin-bottom: 6px;
+}
+.infocon p{
+    font-size: 12px;
+}
+p{
+     color: rgb(83, 83, 83);
+}

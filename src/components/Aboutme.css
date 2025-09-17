@@ -1,0 +1,36 @@
+.cardcon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+section h3{
+    padding-left: 5%;
+}
+section span{
+    font-size: 13px;
+    
+}
+.hr{
+    width: 90%;
+     background-color: rgb(211, 211, 211);
+}
+.hrs {
+  width: 90%;
+  position: fixed;
+  bottom: 8%;
+  left: 0;              /* start from left edge */
+  margin: 0 auto;       /* center horizontally */
+  right: 0;
+  background-color: rgb(211, 211, 211);
+  
+}
+
+section span{
+    position: fixed;
+    bottom: 3%;
+  left: 0;
+  width: 100%;
+  padding-left: 5%;
+}
